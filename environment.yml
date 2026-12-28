@@ -1,0 +1,9 @@
+name: starter-conda-claude
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12 # change to suit your project
+  - nodejs=22
+variables:
+  DISABLE_AUTOUPDATER: "1"
